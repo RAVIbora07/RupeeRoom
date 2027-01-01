@@ -1,35 +1,157 @@
-RupeeRoom 💸
+# 💸 RupeeRoom
 
-RupeeRoom is an app that helps college students with a fixed monthly income to know what they can safely spend on upcoming bills and other expenses. It uses AI to help them avoid having a month-end financial crunch.
+**Manage your money. Spend smarter. Stay financially confident.**
 
-Target Users: College Students
+RupeeRoom is an AI-powered personal finance management platform designed especially for college students who rely on a fixed monthly allowance or income.
 
-🛠️ Tech Stack
+Managing money as a student can be challenging. Between daily expenses, upcoming bills, subscriptions, and unexpected costs, it is easy to run out of money before the month ends.
 
-Frontend: Next.js + React + TypeScript
+RupeeRoom aims to solve this problem by helping students understand their spending habits, plan their monthly budgets, and identify how much money they can safely spend while keeping enough aside for upcoming expenses.
 
-Styling : Tailwind CSS + shadcn/ui
+With the planned integration of Google's Gemini API, RupeeRoom will also provide intelligent financial insights and personalized spending suggestions to help students make better financial decisions.
 
-Backend: Next.js API Routes
+## 🎯 Target Users
 
-DB: Supabase PostgreSQL
+- College and university students.
+- Students receiving a fixed monthly allowance.
+- Young adults looking to develop better budgeting habits.
+- Individuals who want to track expenses and manage limited income.
 
-AI: Google Gemini API
+## 🛠️ Tech Stack
 
-⚙️ Setup
+| Technology | Purpose |
+|---|---|
+| Next.js | Full-stack React framework |
+| React | Frontend user interface |
+| TypeScript | Type-safe development |
+| Tailwind CSS | Responsive styling |
+| shadcn/ui | Reusable UI components |
+| Next.js API Routes | Backend API functionality |
+| Supabase PostgreSQL | Database and data storage |
+| Google Gemini API | AI-powered financial insights |
 
-🚧 Coming Soon!
+## ✨ Planned Features
 
-The installation instructions, prerequisites and how to configure will all come soon.
+- **Monthly Budget Management:** Set a monthly allowance and plan spending.
+- **Expense Tracking:** Record and categorize everyday expenses.
+- **Safe-to-Spend Calculation:** Understand how much money is available after accounting for upcoming bills and planned expenses.
+- **Upcoming Bills Management:** Keep track of recurring payments and financial commitments.
+- **AI Financial Assistant:** Use the Google Gemini API to generate personalized financial insights and spending suggestions.
+- **Spending Analysis:** Understand spending patterns and identify areas where money can be saved.
+- **Student-Friendly Dashboard:** View monthly allowance, expenses, and remaining balance in one place.
 
-📁 Project Structure
+## 🚀 Current Frontend Progress
 
-Coming soon!
+The initial frontend skeleton has been implemented using Next.js, React, TypeScript, and Tailwind CSS.
 
-✨ Features
+Currently implemented:
 
-Coming soon!
+- Responsive Home page.
+- About page.
+- Dashboard page structure.
+- Login page UI placeholder.
+- Reusable Navbar component.
+- Reusable Hero component.
+- Reusable Card component.
+- Reusable Footer component.
+- Basic navigation between application routes.
 
-📌 Project Status
+**Note:** Authentication, database connectivity, expense tracking, and Gemini API integration are planned for future development and are not yet functional.
 
-Work in progress.
+## 📁 Project Structure
+
+```text
+RupeeRoom/
+│
+├── frontend/
+│   ├── app/
+│   │   ├── about/
+│   │   │   └── page.tsx
+│   │   ├── dashboard/
+│   │   │   └── page.tsx
+│   │   ├── login/
+│   │   │   └── page.tsx
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   │
+│   ├── components/
+│   │   ├── Navbar.tsx
+│   │   ├── Hero.tsx
+│   │   ├── Card.tsx
+│   │   └── Footer.tsx
+│   │
+│   ├── public/
+│   ├── package.json
+│   └── README.md
+│
+├── README.md
+└── .gitignore
+```
+
+## ⚙️ Getting Started
+
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js (LTS version recommended).
+- npm.
+- Git.
+- Visual Studio Code (recommended).
+
+### Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/RAVIbora07/RupeeRoom.git
+```
+
+**2. Navigate to the frontend directory**
+
+```bash
+cd RupeeRoom/frontend
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Open the application**
+
+Visit:
+
+```text
+http://localhost:3000
+```
+
+## 🔮 Future Development
+
+The upcoming development phases aim to introduce:
+
+- Supabase integration for database management.
+- User authentication and account management.
+- Expense and income management functionality.
+- Google Gemini API integration for AI-driven financial assistance.
+- Personalized budgeting recommendations.
+- Interactive spending analytics and visualizations.
+- Improved dashboard functionality.
+
+## 📌 Project Status
+
+**Work in Progress 🚧**
+
+RupeeRoom is currently in its initial frontend development phase. The project will progressively evolve into a full-stack, AI-powered financial management platform for students.
+
+---
+
+**RupeeRoom — Because every rupee deserves a plan. 💚**
